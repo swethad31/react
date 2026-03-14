@@ -1,0 +1,41 @@
+/* index.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+}
+
+.container {
+  padding: 20px;
+}
+
+/* Carousel caption overlay */
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent dark */
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+/* Button hover animation */
+button.btn:hover {
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Responsive image with slight shadow */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Add smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,23 @@
+
+h2 {
+  color: #333;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
+
+p {
+  
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}

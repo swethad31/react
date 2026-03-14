@@ -1,0 +1,35 @@
+.home-wrapper {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  padding: 0 40px;
+  gap: 30px;
+}
+
+.left-content {
+  flex: 1;
+  max-width: 50%;
+  text-align: left;
+}
+
+.left-content h3 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.left-content p {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.right-carousel {
+  flex: 1;
+  max-width: 50%;
+}
+
+.carousel-image {
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+}

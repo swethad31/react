@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Inter", sans-serif;
+}
+#root {
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  padding: 20px;
+  margin: 0;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  height: 900px; 
+  background-color: #f7f7f9;
+  border-radius: 5px;
+  padding: 20px;
+  box-sizing: border-box;
+  justify-content: space-between; 
+}
+
+h3{
+  margin: 5px 0;
+  text-transform: uppercase;
+  text-align: left;
+  margin: 20px;
+}
+
+p{
+  font-size: 14px;
+  line-height: 21px;
+  margin: 20px;
+}
+
+.card-container{
+  
+  background-color: #f7f7f9;
+  border-radius: 5px;
+  box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.75);
+}
+
+.ing{
+  height: 400px;
+  width: 400px;
+  border-radius: 5px;
+  padding: auto;
+  margin: 20px;
+  object-fit: cover;
+}
+.pro{
+  color: black;
+  background: yellow;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 3px 7px;
+  position: absolute;
+  
+}
+
+.buttons{
+  display: flex;
+  gap: 10px;
+  margin: 20px 120px 20px 150px;
+}
+button.primary{
+  background-color: yellow;
+  border-radius: 3px;
+  padding: 10px;
+  font-weight: 500;
+  padding: 10px 20px;
+}
+button.primary.outline{
+  background-color: transparent;
+}
+
